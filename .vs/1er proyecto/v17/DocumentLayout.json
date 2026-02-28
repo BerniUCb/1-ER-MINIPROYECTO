@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROYECTO MINI\\1er proyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\controllers\\comentarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\controllers\\comentarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\dtos\\comentariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\dtos\\comentariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\models\\externalcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\models\\externalcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\services\\icomentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\services\\icomentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|d:\\proyecto mini\\1er proyecto\\1er proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664260C9-372F-4368-B982-FC28FD52C9B3}|1er proyecto\\1er proyecto.csproj|solutionrelative:1er proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Program.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Program.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Program.cs",
+              "RelativeToolTip": "1er proyecto\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:17:28.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComentariosController.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\ComentariosController.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Controllers\\ComentariosController.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\ComentariosController.cs",
+              "RelativeToolTip": "1er proyecto\\Controllers\\ComentariosController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:16:39.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComentarioService.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Services\\ComentarioService.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Services\\ComentarioService.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Services\\ComentarioService.cs",
+              "RelativeToolTip": "1er proyecto\\Services\\ComentarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:12:34.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IComentarioService.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Services\\IComentarioService.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Services\\IComentarioService.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Services\\IComentarioService.cs",
+              "RelativeToolTip": "1er proyecto\\Services\\IComentarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:11:52.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComentarioDto.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\DTOs\\ComentarioDto.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\DTOs\\ComentarioDto.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\DTOs\\ComentarioDto.cs",
+              "RelativeToolTip": "1er proyecto\\DTOs\\ComentarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:11:31.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExternalComment.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Models\\ExternalComment.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Models\\ExternalComment.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Models\\ExternalComment.cs",
+              "RelativeToolTip": "1er proyecto\\Models\\ExternalComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:11:05.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "1er proyecto\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "1er proyecto\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:10:10.375Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

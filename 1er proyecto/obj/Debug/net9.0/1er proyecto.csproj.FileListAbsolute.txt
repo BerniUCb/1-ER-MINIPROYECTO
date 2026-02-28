@@ -1,0 +1,33 @@
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\appsettings.Development.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\appsettings.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.staticwebassets.endpoints.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.exe
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.deps.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.runtimeconfig.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\1er proyecto.pdb
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.csproj.AssemblyReference.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.AssemblyInfoInputs.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.AssemblyInfo.cs
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.csproj.CoreCompileInputs.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.MvcApplicationPartsAssemblyInfo.cs
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.MvcApplicationPartsAssemblyInfo.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\scopedcss\bundle\1er proyecto.styles.css
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\staticwebassets.build.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\staticwebassets.development.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proy.79B5AF11.Up2Date
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\refint\1er proyecto.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.pdb
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.genruntimeconfig.cache
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\ref\1er proyecto.dll
