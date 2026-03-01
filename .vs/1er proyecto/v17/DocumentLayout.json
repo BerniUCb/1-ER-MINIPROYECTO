@@ -48,7 +48,7 @@
               "RelativeDocumentMoniker": "1er proyecto\\Program.cs",
               "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Program.cs",
               "RelativeToolTip": "1er proyecto\\Program.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T23:17:28.179Z"
             },
@@ -60,7 +60,7 @@
               "RelativeDocumentMoniker": "1er proyecto\\Controllers\\ComentariosController.cs",
               "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\ComentariosController.cs",
               "RelativeToolTip": "1er proyecto\\Controllers\\ComentariosController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T23:16:39.35Z",
               "EditorCaption": ""
@@ -73,9 +73,10 @@
               "RelativeDocumentMoniker": "1er proyecto\\Services\\ComentarioService.cs",
               "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Services\\ComentarioService.cs",
               "RelativeToolTip": "1er proyecto\\Services\\ComentarioService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAGwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T23:12:34.37Z"
+              "WhenOpened": "2026-02-28T23:12:34.37Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -99,7 +100,8 @@
               "RelativeToolTip": "1er proyecto\\DTOs\\ComentarioDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T23:11:31.438Z"
+              "WhenOpened": "2026-02-28T23:11:31.438Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -109,9 +111,10 @@
               "RelativeDocumentMoniker": "1er proyecto\\Models\\ExternalComment.cs",
               "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Models\\ExternalComment.cs",
               "RelativeToolTip": "1er proyecto\\Models\\ExternalComment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T23:11:05.832Z"
+              "WhenOpened": "2026-02-28T23:11:05.832Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -121,9 +124,10 @@
               "RelativeDocumentMoniker": "1er proyecto\\Controllers\\WeatherForecastController.cs",
               "ToolTip": "D:\\PROYECTO MINI\\1er proyecto\\1er proyecto\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "1er proyecto\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T23:10:10.375Z"
+              "WhenOpened": "2026-02-28T23:10:10.375Z",
+              "EditorCaption": ""
             }
           ]
         }

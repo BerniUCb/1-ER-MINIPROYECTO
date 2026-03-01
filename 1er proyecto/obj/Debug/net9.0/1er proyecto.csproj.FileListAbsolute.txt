@@ -31,3 +31,4 @@ D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\refint\1er proyecto.
 D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.pdb
 D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.genruntimeconfig.cache
 D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\ref\1er proyecto.dll
+D:\PROYECTO MINI\1er proyecto\1er proyecto\obj\Debug\net9.0\1er proyecto.sourcelink.json

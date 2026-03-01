@@ -12,106 +12,138 @@ namespace _1er_proyecto.Services
 
         public ComentarioService(HttpClient httpClient) => _httpClient = httpClient;
 
-        private async Task<List<ExternalComment>> GetAllAsync()
+        private async Task<List<ExternalComment>> GetOriginales()
         {
             var res = await _httpClient.GetAsync(Url);
-            var content = await res.Content.ReadAsStringAsync();
-            return JsonSerializer.Deserialize<List<ExternalComment>>(content, new JsonSerializerOptions { PropertyNameCaseInsensitive = true }) ?? new();
+            var json = await res.Content.ReadAsStringAsync();
+            return JsonSerializer.Deserialize<List<ExternalComment>>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true }) ?? new List<ExternalComment>();
         }
 
-        // 1. Comentarios por Publicación
+        // 1. GET /post/{postId}
         public async Task<object> GetComentariosPorPostAsync(int postId)
         {
-            var all = await GetAllAsync();
-            var filtered = all.Where(c => c.PostId == postId).ToList();
-
-            if (!filtered.Any()) return new { mensaje = "El post no tiene comentarios, ¡puedes agregar uno!" };
-
-            return new
+            var todos = await GetOriginales();
+            var lista = new List<ComentarioDto>();
+            foreach (var c in todos)
             {
-                postId,
-                totalComentarios = filtered.Count,
-                comentarios = filtered.Select(c => new ComentarioDto
+                if (c.PostId == postId)
                 {
-                    Id = c.Id,
-                    Autor = c.Name,
-                    Email = c.Email,
-                    EmailValido = Regex.IsMatch(c.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"),
-                    Contenido = c.Body,
-                    ContenidoResumido = c.Body.Length > 50 ? c.Body.Substring(0, 50) + "..." : c.Body
-                })
-            };
+                    lista.Add(new ComentarioDto
+                    {
+                        Id = c.Id,
+                        Autor = c.Name,
+                        Email = c.Email,
+                        EmailValido = Regex.IsMatch(c.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"),
+                        Contenido = c.Body,
+                        ContenidoResumido = c.Body.Length > 50 ? c.Body.Substring(0, 50) + "..." : c.Body
+                    });
+                }
+            }
+            if (lista.Count == 0) return new { mensaje = "El post no tiene comentarios, puede agregar uno" };
+            return new { postId, totalComentarios = lista.Count, comentarios = lista };
         }
 
-        // 2. Busqueda por Dominio 
+        // 2. GET /email?dominio={texto}
         public async Task<object> GetByDominioAsync(string dominio)
         {
-            var all = await GetAllAsync();
-            var matches = all.Where(c => c.Email.Contains(dominio, StringComparison.OrdinalIgnoreCase)).ToList();
+            var todos = await GetOriginales();
+            var filtrados = new List<object>();
+            var distribucion = new Dictionary<string, int>();
 
-            return new
+            foreach (var c in todos)
             {
-                dominioBuscado = dominio,
-                totalEncontrados = matches.Count,
-                distribucionPorDominio = matches.GroupBy(c => "@" + c.Email.Split('@').Last()).ToDictionary(g => g.Key, g => g.Count()),
-                comentarios = matches.Select(c => new {
-                    c.Id,
-                    Autor = c.Name,
-                    c.Email,
-                    ContenidoResumido = c.Body.Length > 30 ? c.Body.Substring(0, 30) + "..." : c.Body
-                })
-            };
+                if (c.Email.ToLower().Contains(dominio.ToLower()))
+                {
+                    string d = "@" + c.Email.Split('@')[1];
+                    if (distribucion.ContainsKey(d)) distribucion[d]++; else distribucion[d] = 1;
+
+                    filtrados.Add(new
+                    {
+                        id = c.Id,
+                        autor = c.Name,
+                        email = c.Email,
+                        contenidoResumido = c.Body.Length > 30 ? c.Body.Substring(0, 30) + "..." : c.Body
+                    });
+                }
+            }
+            return new { dominioBuscado = dominio, totalEncontrados = filtrados.Count, distribucionPorDominio = distribucion, comentarios = filtrados };
         }
 
-        // 3. Analisis de Comentarios
+        // 3. Analis
         public async Task<object> GetAnalisisPostAsync(int postId)
         {
-            var all = await GetAllAsync();
-            var comments = all.Where(c => c.PostId == postId).ToList();
-            if (!comments.Any()) return null;
+            var todos = await GetOriginales();
+            var postComments = new List<ExternalComment>();
+            foreach (var x in todos) if (x.PostId == postId) postComments.Add(x);
+            if (postComments.Count == 0) return null;
 
-            var validos = comments.Count(c => Regex.IsMatch(c.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"));
+            int validos = 0;
+            double sumaLen = 0;
+            var doms = new Dictionary<string, int>();
+            var auts = new Dictionary<string, int>();
+            var palabras = new Dictionary<string, int>();
 
-            var palabras = string.Join(" ", comments.Select(c => c.Body))
-                .ToLower().Split(new[] { ' ', '\n', '\r', '.', ',' }, StringSplitOptions.RemoveEmptyEntries)
-                .Where(p => p.Length > 3)
-                .GroupBy(p => p).OrderByDescending(g => g.Count()).FirstOrDefault();
+            foreach (var c in postComments)
+            {
+                if (Regex.IsMatch(c.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$")) validos++;
+                sumaLen += c.Body.Length;
+
+                // Contar Dominios
+                string d = "@" + c.Email.Split('@')[1];
+                if (doms.ContainsKey(d)) doms[d]++; else doms[d] = 1;
+
+                // Contar Autores
+                if (auts.ContainsKey(c.Name)) auts[c.Name]++; else auts[c.Name] = 1;
+
+                //palabr amas comun
+                string[] parts = c.Body.ToLower().Split(new[] { ' ', '\n', '\r', '.', ',' }, StringSplitOptions.RemoveEmptyEntries);
+                foreach (var p in parts)
+                {
+                    if (p.Length > 3)
+                    {
+                        if (palabras.ContainsKey(p)) palabras[p]++; else palabras[p] = 1;
+                    }
+                }
+            }
+
+            // Buscar la palabra mas comun manualmente
+            string topPalabra = ""; int maxPalabra = 0;
+            foreach (var kvp in palabras) if (kvp.Value > maxPalabra) { topPalabra = kvp.Key; maxPalabra = kvp.Value; }
 
             return new
             {
                 postId,
                 analisis = new
                 {
-                    totalComentarios = comments.Count,
+                    totalComentarios = postComments.Count,
                     emailsValidos = validos,
-                    porcentajeValido = $"{(double)validos / comments.Count * 100:N1}%",
-                    topDominios = comments.GroupBy(c => "@" + c.Email.Split('@').Last()).ToDictionary(g => g.Key, g => g.Count()),
-                    topAutores = comments.GroupBy(c => c.Name).OrderByDescending(g => g.Count()).Take(3).ToDictionary(g => g.Key, g => g.Count()),
-                    palabraMasComun = new { palabra = palabras?.Key, frecuencia = palabras?.Count() },
-                    longitudPromedio = comments.Average(c => c.Body.Length)
+                    porcentajeValido = ((double)validos / postComments.Count * 100).ToString("N1") + "%",
+                    topDominios = doms,
+                    topAutores = auts,
+                    palabraMasComun = new { palabra = topPalabra, frecuencia = maxPalabra },
+                    longitudPromedio = Math.Round(sumaLen / postComments.Count, 1)
                 }
             };
         }
 
-        // 4. Comentario Aleatorio 
+        // 4. ALEATORIO
         public async Task<object> GetComentarioAleatorioAsync()
         {
-            var all = await GetAllAsync();
-            var random = all[new Random().Next(all.Count)];
-
+            var todos = await GetOriginales();
+            var c = todos[new Random().Next(todos.Count)];
             return new
             {
                 comentarioAleatorio = new
                 {
-                    random.Id,
-                    Autor = random.Name,
-                    random.Email,
-                    mensaje = random.Body.Length > 100 ? random.Body.Substring(0, 100) + "..." : random.Body
+                    id = c.Id,
+                    autor = c.Name,
+                    email = c.Email,
+                    mensaje = c.Body.Length > 100 ? c.Body.Substring(0, 100) + "..." : c.Body
                 },
                 sugerencias = new
                 {
-                    verConversacionCompleta = $"/api/comentarios/post/{random.PostId}",
-                    otrosComentariosDelAutor = $"/api/comentarios/buscar?autor={random.Name}"
+                    verConversacionCompleta = $"/api/comentarios/post/{c.PostId}",
+                    otrosComentariosDelAutor = $"/api/comentarios/buscar?autor={Uri.EscapeDataString(c.Name)}"
                 }
             };
         }

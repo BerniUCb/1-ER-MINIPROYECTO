@@ -1,8 +1,8 @@
 [
   {
     "ContainingType": "_1er_proyecto.Controllers.ComentariosController",
-    "Method": "GetAleatorio",
-    "RelativePath": "api/Comentarios/aleatorio",
+    "Method": "Aleatorio",
+    "RelativePath": "api/comentarios/aleatorio",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -11,8 +11,8 @@
   },
   {
     "ContainingType": "_1er_proyecto.Controllers.ComentariosController",
-    "Method": "GetEmail",
-    "RelativePath": "api/Comentarios/email",
+    "Method": "BuscarEmail",
+    "RelativePath": "api/comentarios/email",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -27,8 +27,8 @@
   },
   {
     "ContainingType": "_1er_proyecto.Controllers.ComentariosController",
-    "Method": "GetPost",
-    "RelativePath": "api/Comentarios/post/{postId}",
+    "Method": "GetPorPost",
+    "RelativePath": "api/comentarios/post/{postId}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -43,8 +43,8 @@
   },
   {
     "ContainingType": "_1er_proyecto.Controllers.ComentariosController",
-    "Method": "GetAnalisis",
-    "RelativePath": "api/Comentarios/post/{postId}/analisis",
+    "Method": "Analizar",
+    "RelativePath": "api/comentarios/post/{postId}/analisis",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
