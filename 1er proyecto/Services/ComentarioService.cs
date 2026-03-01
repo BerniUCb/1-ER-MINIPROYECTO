@@ -69,7 +69,7 @@ namespace _1er_proyecto.Services
             return new { dominioBuscado = dominio, totalEncontrados = filtrados.Count, distribucionPorDominio = distribucion, comentarios = filtrados };
         }
 
-        // 3. Analis
+        // 3.ANALISIS ESTADISTICO 
         public async Task<object> GetAnalisisPostAsync(int postId)
         {
             var todos = await GetOriginales();
@@ -95,7 +95,7 @@ namespace _1er_proyecto.Services
                 // Contar Autores
                 if (auts.ContainsKey(c.Name)) auts[c.Name]++; else auts[c.Name] = 1;
 
-                //palabr amas comun
+                // Palabra mas comun
                 string[] parts = c.Body.ToLower().Split(new[] { ' ', '\n', '\r', '.', ',' }, StringSplitOptions.RemoveEmptyEntries);
                 foreach (var p in parts)
                 {
@@ -110,6 +110,7 @@ namespace _1er_proyecto.Services
             string topPalabra = ""; int maxPalabra = 0;
             foreach (var kvp in palabras) if (kvp.Value > maxPalabra) { topPalabra = kvp.Key; maxPalabra = kvp.Value; }
 
+            // APLICAMOS EL RECORTE DE TOP 5 Y TOP 3 aqui MISMO
             return new
             {
                 postId,
@@ -118,15 +119,20 @@ namespace _1er_proyecto.Services
                     totalComentarios = postComments.Count,
                     emailsValidos = validos,
                     porcentajeValido = ((double)validos / postComments.Count * 100).ToString("N1") + "%",
-                    topDominios = doms,
-                    topAutores = auts,
+
+                    // Ordenamos de mayor a menor y tomamos 5
+                    topDominios = doms.OrderByDescending(x => x.Value).Take(5).ToDictionary(x => x.Key, x => x.Value),
+
+                    // Ordenamos de mayor a menor y tomamos 3
+                    topAutores = auts.OrderByDescending(x => x.Value).Take(3).ToDictionary(x => x.Key, x => x.Value),
+
                     palabraMasComun = new { palabra = topPalabra, frecuencia = maxPalabra },
-                    longitudPromedio = Math.Round(sumaLen / postComments.Count, 1)
+                    longitudPromedio = Math.Round(sumaLen / postComments.Count, 1) // El profe puso 124.5 (1 decimal)
                 }
             };
         }
 
-        // 4. ALEATORIO
+        // 4. ALEATORIO (CORREGIDO ESPACIOS EN LA RUTA)
         public async Task<object> GetComentarioAleatorioAsync()
         {
             var todos = await GetOriginales();
@@ -143,7 +149,7 @@ namespace _1er_proyecto.Services
                 sugerencias = new
                 {
                     verConversacionCompleta = $"/api/comentarios/post/{c.PostId}",
-                    otrosComentariosDelAutor = $"/api/comentarios/buscar?autor={Uri.EscapeDataString(c.Name)}"
+                    otrosComentariosDelAutor = $"/api/comentarios/buscar?autor={c.Name}" 
                 }
             };
         }
